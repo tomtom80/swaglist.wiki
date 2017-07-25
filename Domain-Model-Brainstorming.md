@@ -10,9 +10,19 @@
 * WishMaker adds Description to WishItem (optional)
 * WishMaker adds Location to WishItem (URL, free text)
 * WishMaker uploads Image to WishItem
++ WishMaker can prioritize WishItem
 
 
 * User/Follower follows User/Swagger
 * User/Follower copies WishItem to his WishList
 * User/Giver can fulfill a WishItem of Wishmaker
-* User/Giver can create GiverGroup for WishItem's or WishList of WishMaker
+* User/Giver can create GiverChatGroup for WishItem of WishMaker
+* User can write message to GiverGroup (1:n)
+* User can write message to User/Receiver (1:1)
+* User/Giver can create Poll about WishItem in GiverGroup 
+* User/Giver can prioritize WishItem in Poll
+* User/Giver can add Location/Recommendation to WishItem in GiverGroup
+* User can offer hisself as take care guy candidate in GiverGroup
+* User can approve take care guy candidate in GiverGroup
+
+* User earns points for take care jobs/recommendation ...

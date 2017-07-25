@@ -2,13 +2,14 @@
   * WishMaker
   * Giver
   * Follower
+  * Take Care Guy
 
 
 * WishMaker can create new WishItem on his WishList
 * WishMaker can edit WishItem
 * WishMaker adds Name to WishItem (required)
 * WishMaker adds Description to WishItem (optional)
-* WishMaker adds Location to WishItem (URL, free text)
+* WishMaker adds WishItemReference to WishItem (URL, free text)
 * WishMaker uploads Image to WishItem
 + WishMaker can prioritize WishItem
 
@@ -21,8 +22,10 @@
 * User can write message to User/Receiver (1:1)
 * User/Giver can create Poll about WishItem in GiverGroup 
 * User/Giver can prioritize WishItem in Poll
-* User/Giver can add Location/Recommendation to WishItem in GiverGroup
+* User/Giver can recommend WishItemReference for WishItem in GiverGroup
 * User can offer hisself as take care guy candidate in GiverGroup
 * User can approve take care guy candidate in GiverGroup
+* Wisher can write recommendations for WishItem and WishItemReference 
+* Wisher can rate WishItem after fulfillment 
 
-* User earns points for take care jobs/recommendation ...
+* User earns points for take care jobs/recommendation/poll prioritization's which got good rated.

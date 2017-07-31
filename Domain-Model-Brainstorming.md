@@ -12,6 +12,7 @@
 * WishMaker adds WishItemReference to WishItem (URL, free text)
 * WishMaker uploads Image to WishItem
 * WishMaker can prioritize WishItem
+* Wish can be published for different groups/circles (1:1,broadcast, multicast)
 
 WishState: Draft, Published, Fulfilled
 

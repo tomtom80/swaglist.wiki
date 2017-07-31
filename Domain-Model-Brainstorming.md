@@ -11,7 +11,9 @@
 * WishMaker adds Description to WishItem (optional)
 * WishMaker adds WishItemReference to WishItem (URL, free text)
 * WishMaker uploads Image to WishItem
-+ WishMaker can prioritize WishItem
+* WishMaker can prioritize WishItem
+
+WishState: Draft, Published, Fulfilled
 
 
 * User/Follower follows User/Swagger
